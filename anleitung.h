@@ -27,7 +27,7 @@ Nachteile gegenüber einer Broker-App (Kontras)
 2. Inbetriebnahme & Erste Einrichtung
 
 Schritt 1: Firmware flashen & WLAN verbinden (WiFiManager)
-1. Lege die Dateien Smarter_Aktien_Monitor.ino und bootscreen.h in denselben Sketch-Ordner und flashe den Sketch auf deinen Wemos D1 Mini (ESP8266).
+1. Flashe die Datei Aktienkurs_Final.ino.bin auf deinen ESP8266.
 2. Nach dem Start öffnet das Gerät automatisch für 3 Minuten (180 Sekunden) den WLAN-Hotspot „Aktien-Setup“ (erfolgt in dieser Zeit keine Eingabe, schließt sich das Portal automatisch).
 3. Verbinde dich mit deinem Smartphone oder PC mit „Aktien-Setup“ (ohne Passwort), öffne im Browser http://192.168.4.1, tippe auf „Configure WiFi“, wähle dein 2,4-GHz-Heimnetz aus, gib das WLAN-Passwort ein und bestätige mit „Save“.
 
