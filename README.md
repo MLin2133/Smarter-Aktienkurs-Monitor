@@ -38,6 +38,8 @@ Ein autarker, smarter Börsen- und Depot-Monitor für den **ESP8266**, der aktue
 | **Piezo-Buzzer** | + (Signal) | `D8` | GPIO 15 |
 | **WS2812B LED (optional)** | DIN | `D4` | GPIO 2 |
 
+![Verkabelung](Anschlussplan.svg)
+
 ### Arduino-Bibliotheken
 Bitte installiere folgende Bibliotheken über den Arduino Bibliotheksverwalter:
 * `U8g2` (by oliver)
