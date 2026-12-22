@@ -1,4 +1,7 @@
-/*
+#pragma once
+#include <Arduino.h>
+
+const char anleitung_text[] PROGMEM = R"rawliteral(
 Smarter Aktien-Monitor Pro – Projektbeschreibung & Bedienungsanleitung
 
 1. Funktionsbeschreibung
@@ -100,4 +103,4 @@ B. Stromversorgung & Hinweise zum Aufbau
 - Spannungsversorgung: Der Wemos D1 Mini wird über ein handelsübliches 5V-USB-Netzteil versorgt. Alle GND-Leitungen der Bauteile müssen miteinander verbunden sein.
 - Display-Ausrichtung: Falls das Display auf dem Kopf steht, in der Hauptdatei bei der Initialisierung von u8g2 zwischen U8G2_R0 (0 Grad) und U8G2_R2 (180 Grad) wechseln.
 - Hardware-Kompatibilität: Die Pin-Belegung von OLED, Drehgeber, Buzzer und WS2812B-LED ist zu 100 % identisch mit dem Tankpreis-Monitor – Gehäuse und Platine können direkt weiterverwendet werden.
-*/
+)rawliteral";
