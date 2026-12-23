@@ -1,6 +1,6 @@
 # 📈 Smarter Aktien-Monitor Pro (ESP8266)
 
-Ein autarker, smarter Börsen- und Depot-Monitor für den **ESP8266**, der aktuelle Aktienkurse über **Yahoo Finance** (komplett ohne API-Key) oder **Finnhub.io** abruft, auf einem **1,3" SH1106 OLED-Display** darstellt, per **Drehencoder (KY-040)** bedient wird und ein umfangreiches **Web-Dashboard** inkl. Depot-Buchführung, 24h-Kursverlauf und Push-Benachrichtigungen (**ntfy**) bereitstellt.
+Ein autarker, smarter Börsen- und Depot-Monitor für den **ESP8266**, der aktuelle Aktienkurse über **Yahoo Finance** (komplett ohne API-Key) oder **Finnhub.io** abruft, auf einem **OLED-Display (1,3" SH1106)** darstellt, per **Drehencoder (KY-040)** bedient wird und ein umfangreiches **Web-Dashboard** inkl. Depot-Buchführung, 24h-Kursverlauf und Push-Benachrichtigungen (**ntfy**) bereitstellt.
 
 ---
 
